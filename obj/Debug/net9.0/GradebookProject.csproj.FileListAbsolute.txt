@@ -1,0 +1,14 @@
+C:\Users\meter\project\GradebookProject\bin\Debug\net9.0\GradebookProject.exe
+C:\Users\meter\project\GradebookProject\bin\Debug\net9.0\GradebookProject.deps.json
+C:\Users\meter\project\GradebookProject\bin\Debug\net9.0\GradebookProject.runtimeconfig.json
+C:\Users\meter\project\GradebookProject\bin\Debug\net9.0\GradebookProject.dll
+C:\Users\meter\project\GradebookProject\bin\Debug\net9.0\GradebookProject.pdb
+C:\Users\meter\project\GradebookProject\obj\Debug\net9.0\GradebookProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\meter\project\GradebookProject\obj\Debug\net9.0\GradebookProject.AssemblyInfoInputs.cache
+C:\Users\meter\project\GradebookProject\obj\Debug\net9.0\GradebookProject.AssemblyInfo.cs
+C:\Users\meter\project\GradebookProject\obj\Debug\net9.0\GradebookProject.csproj.CoreCompileInputs.cache
+C:\Users\meter\project\GradebookProject\obj\Debug\net9.0\GradebookProject.dll
+C:\Users\meter\project\GradebookProject\obj\Debug\net9.0\refint\GradebookProject.dll
+C:\Users\meter\project\GradebookProject\obj\Debug\net9.0\GradebookProject.pdb
+C:\Users\meter\project\GradebookProject\obj\Debug\net9.0\GradebookProject.genruntimeconfig.cache
+C:\Users\meter\project\GradebookProject\obj\Debug\net9.0\ref\GradebookProject.dll
